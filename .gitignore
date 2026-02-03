@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Output files and figures
+*.pdf
+*.png
+**/Figures/
+
+# Analysis results
+analysis_results.txt
+*_statistics.csv
+
+# Data files (large)
+# *.star
+*.mrc
+*.mrcs
+
+# OS specific
+.DS_Store
