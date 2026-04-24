@@ -13,6 +13,12 @@ To obtain the starfiles:
 - Click **Finish**.
 - Locate your template_matches_package_?.star file in: Assets/TemplateMatching/ under your template match project folder.
 
+## Citation
+
+If you use this software, please cite:
+
+> Lingli Kong, Ximena Zottig, Johannes Elferich, Nikolaus Grigorieff (2026) "Unbend, correction of local beam-induced sample motion in cryo-EM images using a 3D spline model", eLife 14:RP109119.  DOI: https://doi.org/10.7554/eLife.109119.3
+
 ## Requirements
 
 - Python 3.8 or higher
@@ -136,6 +142,12 @@ Predefined Y-dimensions for coordinate transformation:
 - yeast: 4338.0
 
 For custom datasets, you'll be prompted to enter the Y dimension manually when using CryoSPARC.
+
+## License
+
+This project is licensed under the [Janelia Research Campus Software License](https://www.janelia.org/open-science/software-licensing). See the [LICENSE](LICENSE) file for details.
+
+Copyright © 2026, Howard Hughes Medical Institute. All rights reserved.
 
 ## Author
 
